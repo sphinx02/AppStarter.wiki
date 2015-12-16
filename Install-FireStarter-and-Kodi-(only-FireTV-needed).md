@@ -3,7 +3,7 @@ Install FireStarter and Kodi
 
 **Install FireStarter and Kodi in less than 5 minutes without anything else than the FireTV itself.**
 
-[ :+1: If you like it, don't forget to buy me a cup of coffee, donation links can be found in the README :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
+[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
 
 ### Short Version:
  * Enable "ADB Debugging" and "Apps from Unknown Sources" in Developer Options
@@ -94,4 +94,4 @@ Voila, Kodi is also installed
 ![Voila, Kodi is also installed](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/25.png "Voila, Kodi is also installed")
 
 
-[ :+1: If you like it, don't forget to buy me a cup of coffee, donation links can be found in the README :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
+[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
