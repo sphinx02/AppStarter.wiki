@@ -53,6 +53,8 @@ Select Favorite
 Select Add
 ![Select Add](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/12.png "Select Add")
 
+
+
 **ATTENTION: PATH HAS CHANGED, USE: http://fs.bpx.li**
 
 Set Path to http://fs.bpx.li and Name: to fire
