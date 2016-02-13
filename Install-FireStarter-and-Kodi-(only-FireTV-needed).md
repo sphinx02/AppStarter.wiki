@@ -53,6 +53,8 @@ Select Favorite
 Select Add
 ![Select Add](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/12.png "Select Add")
 
+**ATTENTION: PATH HAS CHANGED, USE: http://fs.bpx.li**
+
 Set Path to http://fs.bpx.li and Name: to fire
 ![Set Path to http://fs.bpx.li and Name: to fire](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/13.png "Set Path to http://qr.net/firetv and Name: to fire")
 ![Set Path and Name](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/14.1.png "Set Path and Name")
