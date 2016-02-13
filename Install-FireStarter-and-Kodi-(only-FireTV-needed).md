@@ -8,7 +8,7 @@ Install FireStarter and Kodi
 ### Short Version:
  * Enable "ADB Debugging" and "Apps from Unknown Sources" in Developer Options
  * Install "ES File Explorer" from Amazon App Store (search for "Es File")
- * Add a Favorite in "ES File Explorer" which "Path" is set to http://qr.net/firetv and "Name" is set to fire
+ * Add a Favorite in "ES File Explorer" which "Path" is set to http://fs.bpx.li and "Name" is set to fire
  * Open the Favorite to download a .zip-file containing FireStarter
  * Open the .zip-file and select the FireStarter APK file for installation
  * Follow the installation routine and open FireStarter
@@ -53,8 +53,8 @@ Select Favorite
 Select Add
 ![Select Add](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/12.png "Select Add")
 
-Set Path to http://qr.net/firetv and Name: to fire
-![Set Path to http://qr.net/firetv and Name: to fire](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/13.png "Set Path to http://qr.net/firetv and Name: to fire")
+Set Path to http://fs.bpx.li and Name: to fire
+![Set Path to http://fs.bpx.li and Name: to fire](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/13.png "Set Path to http://qr.net/firetv and Name: to fire")
 ![Set Path and Name](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/14.1.png "Set Path and Name")
 
 Select Add
