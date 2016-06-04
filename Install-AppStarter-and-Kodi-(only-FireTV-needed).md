@@ -1,18 +1,18 @@
-Install FireStarter and Kodi
+Install AppStarter and Kodi
 =========
 
-**Install FireStarter and Kodi in less than 5 minutes without anything else than the FireTV itself.**
+**Install AppStarter and Kodi in less than 5 minutes without anything else than the FireTV itself.**
 
-[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
+[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/AppStarter/blob/master/README.md#user-content-donation) 
 
 ### Short Version:
  * Enable "ADB Debugging" and "Apps from Unknown Sources" in Developer Options
  * Install "ES File Explorer" from Amazon App Store (search for "Es File")
  * Add a Favorite in "ES File Explorer" which "Path" is set to http://fs.bpx.li and "Name" is set to fire
- * Open the Favorite to download a .zip-file containing FireStarter
- * Open the .zip-file and select the FireStarter APK file for installation
- * Follow the installation routine and open FireStarter
- * If you want also install Kodi, go to "Updates"-section in FireStarter and select "Update to latest Version" for Kodi
+ * Open the Favorite to download a .zip-file containing AppStarter
+ * Open the .zip-file and select the AppStarter APK file for installation
+ * Follow the installation routine and open AppStarter
+ * If you want also install Kodi, go to "Updates"-section in AppStarter and select "Update to latest Version" for Kodi
  * Voila, both is installed :)
 
 ### Long Version:
@@ -70,8 +70,8 @@ Go down and select the newly created favorite called fire
 After download select Open file
 ![After download select Open file](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/16.png "After download select Open file")
 
-Select the FireStarter-vX.X.X APK file
-![Select the FireStarter-vX.X.X APK file](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/17.png "Select the FireStarter-vX.X.X APK file")
+Select the AppStarter-vX.X.X APK file
+![Select the AppStarter-vX.X.X APK file](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/17.png "Select the FireStarter-vX.X.X APK file")
 
 Select INSTALL
 ![Select INSTALL](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/18.png "Select INSTALL")
@@ -79,8 +79,8 @@ Select INSTALL
 Select OPEN
 ![Select OPEN](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/19.png "Select OPEN")
 
-Voila, FireStarter is already installed
-![Voila, FireStarter is already installed](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/20.png "Voila, FireStarter is already installed")
+Voila, AppStarter is already installed
+![Voila, AppStarter is already installed](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/20.png "Voila, AppStarter is already installed")
 
 If you want also install Kodi, go to Updates and select Update to latest Version
 ![If you want also install Kodi, go to Updates and select Update to latest Version](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/21.png "If you want also install Kodi, go to Updates and select Update to latest Version")
@@ -98,4 +98,4 @@ Voila, Kodi is also installed
 ![Voila, Kodi is also installed](https://github.com/sphinx02/FireStarter/blob/master/Screenshots/INSTALLTUT/25.png "Voila, Kodi is also installed")
 
 
-[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/FireStarter/blob/master/README.md#user-content-donation) 
+[ :+1: If you like it, don't forget to buy me a cup of coffee :+1: ](https://github.com/sphinx02/AppStarter/blob/master/README.md#user-content-donation) 
