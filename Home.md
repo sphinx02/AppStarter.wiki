@@ -1,4 +1,4 @@
-Welcome to the FireStarter wiki!
+Welcome to the AppStarter Wiki!
 =======
 
 
